@@ -115,7 +115,7 @@ export const projects: Project[] = [
     featured: true,
     description:
       "A Philippine job directory refreshed from employers’ official hiring feeds.",
-    outcome: "15,000+ active listings in the Oct 2, 2026 data snapshot.",
+    outcome: "A post about it on X drew 50k+ views and 2.3k+ bookmarks.",
     role: "Product, data pipeline, and web development",
     tech: ["TypeScript", "Next.js", "GitHub Actions"],
     image: {
