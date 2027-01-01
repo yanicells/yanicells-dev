@@ -8,8 +8,17 @@ interface Experience {
   previousRole?: string;
 }
 
-// Dates and roles reflect the October 2026 career update.
+// Dates and roles reflect the October 2026 career update; Oboda follows the December 2026 resume.
 export const experiences: Experience[] = [
+  {
+    organization: "Oboda",
+    title: "Software Engineering Intern",
+    date: "Dec 2026–Present",
+    summary: "Full-stack development for a retail field-reporting app.",
+    description:
+      "Work on a field-reporting app for retail merchandisers, including offline form sync, access control, and notifications.",
+    homepage: true,
+  },
   {
     organization: "Diffusr",
     title: "AI and Software Engineering Intern",
